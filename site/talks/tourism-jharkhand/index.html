@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tourism and local economic development in Jharkhand | EcoKheti Foundation</title>
+<meta name="description" content="Panel presentation by Prakash Kumar, Director, EcoKheti Foundation: tourism in Jharkhand, from footfall to local income.">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&family=Mukta:wght@400;600&display=swap">
+<style>
+html,body{margin:0;height:100%;background:#0E211D;overflow:hidden}
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:0 0}
+#stage section{position:absolute;left:0;top:0;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;display:none}
+#stage section.on{display:block}
+#bar{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;align-items:center;gap:16px;padding:10px;font:14px Inter,Arial,sans-serif;color:#B9CFC8;background:rgba(14,33,29,.85)}
+#bar button{font:inherit;color:#F6F3EA;background:#1F3F38;border:1px solid #35574F;border-radius:6px;padding:8px 16px;cursor:pointer}
+#bar a{color:#EDA66F;text-decoration:none}
+@media print{html,body{overflow:visible;height:auto;background:#fff}#bar{display:none}#stage{position:static;transform:none!important;width:auto;height:auto}#stage section{display:block!important;position:relative;page-break-after:always}@page{size:1920px 1080px;margin:0}}
+
+:root{--dark:#16302B;--light:#F6F3EA;--tone:#ECE6D4;--card:#FCFAF4;--line:#D6CFBA;--accent:#B04A18;--teal:#1F7A6C;--body:#3F4D48;--soft:#B9CFC8;--warm:#EDA66F}
+section{padding:128px;background:var(--light);color:var(--dark);font-family:'Inter',Arial,sans-serif}
+section.pad-foot{padding:128px 128px 160px}
+section.dark{background:var(--dark);color:var(--light)}
+section.tone{background:var(--tone)}
+h1,h2,h3{font-family:'Space Grotesk',Arial,sans-serif;margin:0}
+h1{font-size:104px;line-height:1.05;font-weight:600;letter-spacing:-2px}
+h2{font-size:64px;line-height:1.1;font-weight:600;letter-spacing:-1px;margin-bottom:48px}
+h3{font-size:40px;line-height:1.15;font-weight:600}
+.eyebrow{font-size:24px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--accent);margin:0 0 24px}
+.dark .eyebrow{color:var(--warm)}
+.lead{font-size:30px;line-height:1.4;color:var(--body);margin:0}
+.dark .lead{color:var(--soft)}
+.note{font-size:24px;line-height:1.4;color:var(--body);margin:0}
+.dark .note{color:var(--soft)}
+.foot{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;color:var(--body);margin:0}
+.dark .foot{color:var(--soft)}
+.row{display:flex;gap:32px}
+.card{flex:1;box-sizing:border-box;background:var(--card);border:1px solid var(--line);padding:40px}
+.dark .card{background:#1F3F38;border-color:#35574F}
+.card .ctitle{margin-bottom:16px}
+.card .ctext{font-size:28px;line-height:1.4;color:var(--body);margin:0}
+.dark .card .ctext{color:var(--soft)}
+.big{font-family:'Space Grotesk',Arial,sans-serif;font-size:120px;line-height:1;font-weight:600;color:var(--accent);margin:0 0 20px}
+.dark .big{color:var(--warm)}
+.cover-name{font-size:40px;font-weight:600;margin:64px 0 8px}
+.col{flex:1}
+.plain{margin:0;padding-left:32px;font-size:30px;line-height:1.5;color:var(--body)}
+.dark .plain{color:var(--soft)}
+.plain li{margin-bottom:10px}
+.bars{display:flex;flex-direction:column;gap:22px}
+.bars.wide .bar-label{width:660px;font-size:28px}
+.bars.wide .bar-val{font-size:28px}
+.bars.wide .bar{height:44px}
+.card .tbl td{padding:12px 8px}
+.take{font-family:'Space Grotesk',Arial,sans-serif;font-size:36px;line-height:1.3;font-weight:500;margin:48px 0 0;max-width:1560px}
+.dark .take{color:var(--light)}
+.bar-row{display:flex;align-items:center;gap:24px}
+.bar-label{width:320px;font-size:32px;margin:0;color:var(--body)}
+.bar{height:50px;background:#9DB5AE}
+.bar-val{font-size:32px;margin:0;color:var(--body)}
+.bar-row.me .bar{background:var(--accent)}
+.bar-row.me .bar-label,.bar-row.me .bar-val{font-weight:600;color:var(--dark)}
+.tbl{width:100%;border-collapse:collapse}
+.tbl th,.tbl td{font-size:28px;text-align:left;padding:15px 20px;border-bottom:1px solid var(--line)}
+.tbl th{font-weight:600;color:var(--body)}
+.tbl td.num,.tbl th.num{text-align:right}
+.tbl td.up{font-weight:600;color:var(--accent)}
+.asks{margin:0;padding-left:52px;font-size:36px;line-height:1.35;color:var(--dark)}
+.asks li{margin-bottom:30px;padding-left:12px}
+.map-wrap{position:absolute;left:128px;top:150px;width:968px;height:770px}
+.map-wrap svg{position:absolute;left:0;top:0}
+.map-label{position:absolute;margin:0;white-space:nowrap;font-size:24px;font-weight:600;color:var(--dark)}
+.map-side{position:absolute;left:1180px;top:128px;width:612px}
+.map-side h2{margin-bottom:32px}
+.legend{display:flex;flex-direction:column;gap:14px;margin:0 0 36px}
+.legend-row{display:flex;align-items:center;gap:16px}
+.legend-text{font-size:26px;margin:0;color:var(--body)}
+.key{width:22px;height:22px;flex:none}
+.key.p{background:var(--accent);border-radius:50%}
+.key.n{background:var(--teal);border-radius:50%}
+.key.h{background:var(--dark);transform:rotate(45deg) scale(.8)}
+.side-list{margin:0;padding-left:28px;font-size:26px;line-height:1.4;color:var(--body)}
+.side-list li{margin-bottom:12px}
+.src{margin:0;padding-left:30px;font-size:28px;line-height:1.45;color:var(--body)}
+.src li{margin-bottom:8px}
+
+</style>
+</head>
+<body>
+<div id="stage">
+<section id="cover" class="dark" data-transition="fade">
+<img src="cover.jpg" alt="Hilltop pavilion and viewpoint overlooking Ranchi" style="position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover">
+<div style="position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(90deg,rgba(22,48,43,.9) 0%,rgba(22,48,43,.78) 55%,rgba(22,48,43,.45) 100%)"></div>
+<div style="position:relative">
+<p class="eyebrow">Panel notes · Tourism and local economic development</p>
+<h1>Tourism in Jharkhand: from footfall to local income</h1>
+<p class="cover-name" style="transform:translate(0, 263px)">Prakash Kumar</p>
+<p class="lead" style="transform:translate(0, 263px)">Director, EcoKheti Foundation / <span style="font-family:'Mukta','Inter',Arial,sans-serif">अर्बन</span>-Kheti</p>
+<p class="lead" style="transform:translate(0, 263px)">Development consultant</p>
+<p class="lead" style="transform:translate(0, 263px)">Registered Social Auditor, Institute of Social Auditors of India (Member No. ISAI/SA-654)</p>
+<p class="lead" style="transform:translate(0, 263px)">Ranchi · December 2026</p>
+</div>
+</section>
+<section id="map" data-transition="fade">
+<div class="map-wrap">
+<svg width="968" height="770" viewBox="0 0 968 770" aria-label="Map of Jharkhand with district boundaries and tourism sites marked by type">
+<path d="M939,139L940,144L933,143L930,146L928,138L922,138L919,136L920,134L913,142L904,134L886,128L889,125L894,128L891,124L883,124L879,120L876,121L877,126L869,126L864,119L865,113L860,112L862,108L859,106L862,103L859,95L864,86L860,83L869,77L870,69L873,68L863,58L869,50L863,28L869,23L866,14L878,18L879,6L886,2L886,7L892,11L908,11L912,23L926,25L927,49L931,55L930,62L963,87L964,99L950,114L951,121L945,121L948,127L945,132L942,135L938,134L938,129L935,137L939,139ZM864,37L869,50L863,58L873,68L870,69L869,77L860,83L864,86L859,95L862,103L859,106L862,108L860,112L865,113L864,119L871,127L868,130L860,128L855,136L863,151L863,161L857,167L861,168L859,174L862,178L856,179L849,186L846,183L848,192L853,191L844,193L829,172L822,170L816,175L791,164L779,162L776,165L782,142L780,139L783,136L782,132L785,126L781,125L788,115L795,113L798,108L795,77L809,61L814,61L815,55L826,61L833,31L842,35L847,30L864,37ZM871,127L877,126L876,121L879,120L883,124L891,124L894,128L889,125L886,128L904,134L913,142L920,134L919,136L922,138L928,138L930,146L933,143L940,144L939,139L944,142L948,140L949,143L953,144L949,154L955,157L954,163L953,168L946,169L954,169L953,175L950,176L950,179L942,182L925,175L925,178L929,178L933,183L930,194L931,195L933,191L933,196L936,195L933,199L936,204L931,205L929,212L933,214L930,217L931,221L923,230L923,237L916,242L913,241L911,248L902,254L897,250L886,249L887,234L883,220L884,193L882,189L876,192L864,188L846,190L846,183L849,186L856,179L862,178L859,174L861,168L857,167L863,161L863,151L855,136L860,128L868,130L871,127ZM652,223L655,227L653,231L657,232L656,236L663,243L665,253L659,273L667,271L676,275L671,291L668,295L658,297L658,302L644,300L637,294L628,296L624,300L629,305L623,312L619,326L604,320L586,323L584,329L579,333L573,325L557,327L552,331L547,321L544,324L543,319L540,319L544,316L544,312L537,309L536,304L533,306L529,303L533,300L532,295L528,296L524,291L517,292L518,289L511,286L511,284L499,284L499,279L491,274L493,267L515,259L517,256L521,260L529,259L528,251L524,249L532,242L531,234L526,230L528,214L523,206L529,201L531,188L519,183L515,174L517,170L512,169L511,162L516,156L526,156L521,144L529,140L535,142L535,138L538,134L545,140L552,142L554,138L570,131L570,135L566,140L572,137L578,139L585,149L582,162L586,171L596,176L603,173L603,168L612,177L625,175L621,180L622,192L616,202L624,207L631,206L633,210L636,210L640,213L644,221L652,223ZM776,165L779,162L791,164L816,175L822,170L829,172L843,193L864,188L876,192L882,189L884,193L883,220L887,234L886,249L897,250L897,259L905,260L910,265L909,273L904,275L903,272L898,273L896,270L884,271L892,277L886,279L884,282L885,287L881,289L875,283L868,280L867,287L871,288L867,290L867,295L871,299L864,304L856,304L861,309L857,311L840,304L838,307L833,307L831,305L835,299L825,301L816,297L814,302L810,302L793,299L788,293L785,283L781,283L775,276L767,274L760,283L757,281L758,278L752,276L754,270L761,266L760,259L768,259L774,263L779,250L772,247L770,238L757,236L758,228L752,226L750,220L754,212L745,214L745,209L742,209L748,195L746,173L754,164L753,160L757,161L756,165L761,163L764,167L769,165L770,168L775,170L776,165ZM676,275L667,271L659,273L665,253L663,243L656,236L657,232L653,231L655,227L652,223L655,221L655,211L657,209L660,210L661,204L658,201L662,196L662,192L668,184L673,186L674,180L679,179L684,170L693,178L710,176L714,168L726,172L724,178L733,177L732,180L736,182L741,177L747,183L748,194L742,209L745,209L745,214L754,212L750,220L752,226L758,228L757,236L770,238L772,247L779,250L774,263L768,259L760,259L761,266L754,270L752,276L758,278L760,293L756,298L742,291L732,296L727,288L722,289L722,293L718,292L715,289L716,286L703,282L707,272L703,270L699,278L676,275ZM118,187L132,183L147,162L156,169L155,175L158,175L157,178L164,186L162,193L167,199L174,194L173,189L175,186L179,187L177,192L182,193L183,189L181,184L184,182L189,186L194,183L198,188L203,184L201,181L206,180L212,196L205,202L206,206L214,210L211,212L214,212L216,218L225,219L226,223L229,222L228,225L234,227L233,233L240,231L241,235L245,236L249,233L245,238L246,248L239,247L237,253L243,256L243,261L246,262L256,261L255,267L259,273L265,275L259,284L264,291L260,296L262,300L259,305L267,312L263,316L262,323L255,322L252,325L253,329L245,331L242,326L244,323L242,317L238,316L229,322L216,318L214,327L206,326L195,332L198,326L197,323L190,328L183,322L174,319L173,329L158,339L156,349L152,353L145,354L141,340L132,337L132,325L127,321L123,311L117,311L117,317L107,316L110,314L112,309L109,307L113,299L116,298L117,291L126,286L142,283L138,273L120,261L107,242L109,235L106,227L108,221L114,216L114,198L118,187ZM264,310L259,305L262,300L260,296L264,291L259,284L265,275L259,273L255,267L256,261L243,261L243,256L237,253L239,247L246,248L255,231L254,222L263,221L262,215L278,216L282,219L287,204L295,201L301,194L307,193L311,187L318,191L318,205L321,202L323,204L328,203L327,211L332,218L332,223L346,222L357,213L364,215L368,209L367,221L370,223L372,233L381,233L380,227L393,234L398,229L414,231L427,237L430,234L425,241L423,238L418,237L418,251L414,254L414,262L408,258L385,255L380,261L382,266L381,272L388,279L387,285L401,291L403,304L396,309L393,317L382,318L377,312L372,313L369,316L367,311L363,310L361,307L357,309L357,315L363,316L360,321L361,327L357,326L356,334L364,345L361,350L362,364L365,368L361,367L363,372L359,377L354,376L352,379L349,374L339,367L337,359L332,357L334,351L341,351L341,342L337,338L342,335L340,328L336,326L338,320L335,318L329,320L321,315L316,317L316,310L311,313L302,313L305,310L303,308L304,305L299,296L293,298L293,301L288,301L283,307L280,306L276,309L264,310ZM118,187L114,198L114,216L108,221L106,227L109,235L107,242L120,261L138,273L142,283L126,286L117,291L116,298L113,299L109,307L112,309L110,314L107,316L117,317L117,311L123,311L127,321L132,325L132,337L141,340L145,354L149,352L146,364L141,368L149,376L159,377L155,384L148,390L131,393L132,404L107,398L105,400L98,395L93,389L95,386L87,378L92,370L84,348L75,346L74,341L56,338L59,333L52,330L51,321L44,311L45,301L31,297L27,288L22,289L18,284L6,284L11,279L17,262L16,255L23,247L22,242L17,236L23,230L27,231L33,225L28,217L22,216L22,209L18,206L21,195L42,188L87,193L103,188L118,187ZM658,302L658,297L668,295L671,291L676,275L699,278L703,270L707,272L703,282L716,286L715,289L718,292L722,293L722,289L727,288L732,296L742,291L756,298L760,293L761,279L765,278L767,274L775,276L781,283L785,283L788,293L793,299L814,302L817,307L820,306L820,314L826,316L824,325L826,329L821,335L819,328L816,328L815,336L818,342L815,346L810,345L814,339L808,339L804,343L806,339L792,337L792,340L800,347L796,353L782,350L760,337L754,342L748,334L741,338L743,348L739,342L729,349L720,340L715,337L711,339L707,329L694,324L679,311L666,310L655,303L658,302ZM581,332L586,323L604,320L619,326L623,312L629,305L624,300L628,296L637,294L644,300L658,302L655,303L666,310L679,311L694,324L707,329L711,339L715,337L724,345L730,363L726,365L724,376L713,380L711,376L706,375L682,381L677,387L668,391L659,389L639,382L635,372L628,374L622,370L609,372L597,369L598,364L592,353L592,346L588,345L587,339L583,337L583,332L581,332ZM149,352L152,353L156,349L158,339L173,329L174,319L183,322L190,328L197,323L198,326L195,332L206,326L214,327L216,318L229,322L238,316L242,317L244,323L242,326L245,331L253,329L252,325L255,322L262,323L263,316L267,312L264,310L276,309L280,306L283,307L288,301L293,301L293,298L299,296L304,305L303,308L305,310L302,313L311,313L316,310L316,317L321,315L329,320L335,318L338,320L336,326L340,328L342,335L337,338L341,342L341,351L334,351L332,357L337,359L339,367L345,371L336,382L335,386L340,389L341,396L338,409L336,408L333,411L332,401L330,407L322,413L315,409L315,404L310,405L311,402L308,410L307,404L299,395L297,389L294,393L285,396L286,393L277,382L272,384L269,382L265,394L261,394L256,382L249,380L242,384L241,391L227,389L227,397L219,395L215,401L211,402L213,421L210,421L210,424L205,421L203,427L196,432L198,447L195,454L184,459L169,454L165,458L160,458L156,453L155,448L150,448L146,453L139,450L137,446L141,438L139,427L148,419L151,410L151,397L147,392L159,377L149,376L141,368L146,364L149,352ZM541,318L544,324L547,321L552,331L557,327L573,325L579,333L583,332L583,337L587,339L588,345L592,346L592,353L598,364L597,369L609,372L622,370L628,374L635,372L639,382L659,389L651,393L651,398L644,403L639,403L634,413L636,418L633,423L637,423L637,426L634,426L631,433L628,432L622,435L624,437L623,440L618,436L613,436L610,440L606,436L609,429L607,429L606,433L595,427L589,428L591,407L576,405L575,402L567,401L562,409L570,423L548,427L535,424L529,416L524,415L525,412L521,409L525,405L520,403L516,389L510,385L509,378L508,383L502,385L499,390L492,387L487,395L479,390L479,360L486,354L487,349L484,347L483,351L478,353L472,340L479,336L478,329L488,322L485,317L490,316L492,310L496,312L493,315L499,324L504,318L509,320L510,324L517,330L518,339L524,343L535,328L536,317L541,318ZM485,317L488,322L478,329L479,336L472,340L478,353L483,351L484,347L487,349L486,354L479,360L479,390L487,395L492,387L499,390L502,385L508,383L509,378L510,385L516,389L520,403L525,405L521,409L525,412L524,415L529,416L535,424L530,428L529,436L526,437L522,430L516,431L512,429L500,433L479,425L465,410L459,410L461,406L459,402L456,404L457,410L453,409L449,404L445,409L433,406L431,409L407,402L402,399L400,393L394,391L402,372L415,378L421,374L431,384L444,385L439,378L440,373L446,369L449,360L441,357L440,354L459,340L468,341L471,325L477,321L477,317L485,317ZM345,371L352,379L354,376L359,377L362,372L365,373L364,378L368,382L376,383L384,381L386,382L390,373L398,375L400,379L394,391L400,393L402,399L407,402L431,409L433,406L445,409L449,404L453,409L457,410L456,404L459,402L461,406L459,410L465,410L479,425L499,432L512,429L516,431L522,430L526,437L535,436L535,441L538,443L532,445L534,454L531,456L521,472L525,477L525,483L531,483L534,488L536,498L526,502L517,514L522,527L520,530L527,536L528,546L533,549L529,555L530,559L502,546L488,547L486,551L480,552L476,547L472,557L465,549L468,544L473,545L476,541L474,532L482,535L487,532L485,527L481,526L480,521L484,520L481,517L472,518L479,514L479,507L452,505L447,496L448,492L438,494L431,489L425,491L421,486L422,490L418,495L418,491L411,487L399,488L397,486L401,481L398,481L399,473L391,473L384,469L381,476L370,478L361,489L363,506L357,507L359,513L350,516L351,522L347,528L340,532L340,528L337,525L334,526L332,520L325,517L324,511L330,511L329,495L335,495L336,491L333,489L338,487L341,482L330,474L331,468L336,463L331,459L332,455L328,449L328,442L340,420L338,415L333,415L333,412L329,410L328,407L330,407L332,401L333,411L336,408L338,409L341,396L340,389L335,386L336,382L345,371ZM225,396L227,397L227,389L241,391L242,384L249,380L256,382L261,394L265,394L267,383L277,382L286,393L285,396L294,393L297,389L299,395L307,404L308,410L311,402L310,405L315,404L315,409L322,413L328,407L329,410L333,412L333,415L338,415L340,420L328,442L328,449L332,455L331,459L326,463L320,462L319,465L309,470L308,460L297,458L290,463L285,460L281,464L275,464L272,460L267,461L261,455L256,455L251,446L248,453L244,452L243,442L236,441L234,435L243,423L240,412L242,402L238,401L239,398L235,400L225,396ZM160,458L165,458L169,454L184,459L195,454L198,447L196,432L203,427L205,421L210,424L210,421L213,421L211,402L215,401L219,395L235,400L239,398L238,401L242,402L240,412L243,423L234,435L236,441L243,442L244,452L248,453L251,446L256,455L261,455L267,461L272,460L275,464L281,464L285,460L290,463L297,458L308,460L309,470L319,465L320,462L326,463L332,459L335,460L336,463L331,468L330,474L341,482L338,487L333,489L336,491L335,495L329,495L330,511L324,511L325,517L332,520L334,526L337,525L340,528L340,540L347,540L354,545L354,552L349,551L349,564L353,578L348,577L347,582L343,584L337,580L334,587L327,592L319,585L322,596L317,594L314,589L315,597L312,599L307,595L309,587L309,584L307,588L305,586L306,579L296,578L293,582L295,586L290,586L289,591L282,594L271,593L267,598L260,593L262,590L258,586L254,592L251,589L259,585L260,581L249,578L249,573L241,570L238,570L237,575L233,576L235,578L231,586L226,584L222,588L217,587L218,589L215,590L205,584L206,579L210,578L212,567L222,563L223,554L227,549L222,538L213,537L203,541L202,535L197,539L195,537L190,538L186,528L183,527L182,537L176,541L171,525L172,514L164,508L158,507L153,499L158,486L156,477L160,458ZM340,532L347,528L351,522L350,516L359,513L357,507L363,506L361,489L370,478L381,476L384,469L391,473L399,473L398,481L401,481L397,486L399,488L411,487L418,491L418,495L422,490L421,486L425,491L431,489L438,494L448,492L447,496L452,505L479,507L479,514L472,518L481,517L484,520L480,521L481,526L485,527L487,532L482,535L474,532L476,541L473,545L468,544L465,549L472,557L476,557L471,563L468,564L467,560L462,563L457,577L445,578L441,570L432,568L432,563L428,564L422,559L410,562L403,570L400,569L393,575L391,575L391,572L384,571L380,588L382,590L378,592L375,609L367,619L371,624L367,630L362,615L364,608L360,605L364,592L354,585L353,581L347,581L348,577L353,578L349,564L349,551L354,552L354,545L347,540L340,540L340,532ZM472,557L476,547L480,552L486,551L488,547L502,546L530,559L529,555L533,549L528,546L527,536L520,530L522,527L517,514L526,502L536,498L535,495L541,500L550,497L568,500L569,509L589,516L588,520L597,532L608,534L608,539L600,540L597,545L599,557L604,558L600,566L599,574L591,570L588,577L595,581L591,589L593,607L589,616L572,633L568,631L563,636L564,640L555,642L551,649L544,646L538,640L539,635L532,632L541,622L534,618L531,619L533,616L531,598L528,595L525,599L523,596L517,596L501,604L496,601L493,594L494,591L500,591L495,583L497,577L485,567L480,567L478,572L469,570L462,576L458,576L458,572L462,563L467,560L468,564L471,563L476,557L472,557ZM572,633L589,616L593,607L591,589L595,581L588,577L591,570L599,574L600,566L604,558L599,557L598,551L600,540L608,539L608,534L622,529L626,534L636,533L640,537L645,533L651,536L662,534L666,540L672,535L671,541L668,541L667,545L662,544L660,547L657,544L649,550L655,555L652,564L648,564L649,571L645,580L664,600L665,596L674,598L690,608L689,621L695,629L717,629L717,633L722,635L724,649L722,651L714,650L714,656L717,662L727,664L733,668L731,685L742,692L742,701L729,698L727,701L727,698L725,704L722,699L723,704L727,704L724,710L719,709L723,707L720,705L719,709L715,711L700,708L697,704L694,705L692,698L685,695L682,696L679,691L669,691L668,686L661,680L654,685L651,685L650,690L648,689L633,680L617,658L614,659L605,656L601,652L583,649L572,633ZM367,630L371,624L367,619L375,609L378,592L382,590L380,588L384,571L391,572L391,575L393,575L400,569L403,570L415,559L432,563L432,568L441,570L445,578L462,576L469,570L478,572L480,567L485,567L497,577L495,583L500,591L494,591L493,594L496,601L501,604L517,596L523,596L525,599L528,595L531,598L533,616L531,619L534,618L541,622L532,632L539,635L538,640L544,646L551,649L550,654L556,660L562,663L564,674L558,682L564,683L562,688L568,689L562,692L553,703L565,716L558,729L560,733L547,754L542,757L540,764L537,762L522,764L510,760L509,756L514,752L512,746L516,740L525,741L524,738L520,737L522,735L519,733L507,742L493,746L487,738L476,741L468,737L464,738L459,733L434,722L427,723L427,731L417,732L409,740L401,756L397,755L396,748L390,746L389,742L386,743L387,746L384,741L377,743L372,735L363,733L357,734L352,740L348,739L357,731L358,722L363,717L368,701L366,697L376,692L376,687L371,687L371,681L367,678L370,668L364,657L368,654L365,649L368,642L365,637L367,630ZM206,584L215,590L218,589L217,587L222,588L226,584L231,586L235,578L233,576L237,575L238,570L241,570L249,573L249,578L260,581L259,585L251,589L254,592L258,586L262,590L260,593L267,598L271,593L282,594L289,591L290,586L295,586L293,582L296,578L306,579L305,586L307,588L309,584L309,587L307,595L312,599L315,597L314,589L317,594L322,596L319,585L327,592L334,587L337,580L343,584L353,581L354,585L364,592L360,605L364,608L362,615L367,629L365,637L368,642L366,648L343,658L342,655L329,664L327,657L318,661L312,656L302,658L300,664L283,664L275,661L256,662L244,665L245,671L234,674L234,679L205,681L197,673L186,673L177,667L174,663L174,652L168,651L157,642L147,638L147,629L150,625L156,624L162,615L176,615L190,608L194,602L193,592L199,585L206,584ZM538,134L535,138L535,142L529,140L521,144L526,156L516,156L511,162L512,169L517,170L515,174L519,183L531,188L529,201L523,206L528,214L526,230L531,234L532,242L528,245L524,243L521,247L521,241L509,239L507,243L502,239L496,242L493,237L486,234L484,237L484,232L474,232L471,228L470,231L465,229L458,235L442,232L439,226L435,229L437,215L443,212L437,207L435,208L432,199L425,201L419,197L420,192L433,187L434,184L429,182L441,188L454,184L460,189L464,187L464,180L468,182L470,180L469,175L472,171L479,176L490,176L492,168L486,153L493,151L498,143L498,131L504,122L513,127L531,125L536,128L538,134ZM528,245L524,249L528,251L529,259L521,260L517,256L515,259L493,267L491,274L499,279L499,284L511,284L511,286L518,289L517,292L524,291L528,296L532,295L533,300L529,303L533,306L536,304L537,309L544,312L544,316L540,319L536,317L535,328L524,343L518,339L517,330L510,324L509,320L504,318L499,324L493,315L496,312L491,310L488,317L477,317L477,321L468,330L470,334L468,341L459,340L440,354L441,357L449,360L446,369L440,373L439,378L444,385L431,384L421,374L415,378L402,372L399,378L398,375L390,373L386,382L368,382L364,378L366,375L361,367L365,368L362,364L361,350L364,345L356,334L357,326L361,327L360,321L363,316L357,315L357,309L361,307L363,310L367,311L369,316L372,313L377,312L382,318L393,317L396,309L403,304L402,293L387,285L388,279L381,272L382,266L380,261L385,255L408,258L414,262L414,254L418,251L418,237L423,238L425,241L430,237L430,234L427,237L422,236L414,231L398,229L393,234L380,227L381,233L372,233L369,224L377,216L388,212L383,206L385,203L398,203L403,196L410,196L411,189L425,189L420,192L419,197L425,201L432,199L435,208L437,207L443,212L437,215L435,229L439,226L442,232L458,235L465,229L470,231L471,228L474,232L484,232L484,237L486,234L493,237L496,242L502,239L507,243L509,239L521,241L521,247L524,243L528,245Z" fill="#E4DDC8" stroke="#F6F3EA" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="703" cy="196" r="8" fill="#B04A18" stroke="#F6F3EA" stroke-width="2"/>
+<circle cx="783" cy="218" r="8" fill="#B04A18" stroke="#F6F3EA" stroke-width="2"/>
+<circle cx="587" cy="316" r="8" fill="#B04A18" stroke="#F6F3EA" stroke-width="2"/>
+<circle cx="499" cy="390" r="8" fill="#B04A18" stroke="#F6F3EA" stroke-width="2"/>
+<circle cx="383" cy="240" r="8" fill="#B04A18" stroke="#F6F3EA" stroke-width="2"/>
+<circle cx="493" cy="523" r="8" fill="#B04A18" stroke="#F6F3EA" stroke-width="2"/>
+<circle cx="416" cy="448" r="8" fill="#B04A18" stroke="#F6F3EA" stroke-width="2"/>
+<circle cx="490" cy="431" r="8" fill="#1F7A6C" stroke="#F6F3EA" stroke-width="2"/>
+<circle cx="478" cy="456" r="8" fill="#1F7A6C" stroke="#F6F3EA" stroke-width="2"/>
+<circle cx="448" cy="500" r="8" fill="#1F7A6C" stroke="#F6F3EA" stroke-width="2"/>
+<circle cx="427" cy="576" r="8" fill="#1F7A6C" stroke="#F6F3EA" stroke-width="2"/>
+<circle cx="149" cy="424" r="8" fill="#1F7A6C" stroke="#F6F3EA" stroke-width="2"/>
+<circle cx="200" cy="424" r="8" fill="#1F7A6C" stroke="#F6F3EA" stroke-width="2"/>
+<circle cx="185" cy="333" r="8" fill="#1F7A6C" stroke="#F6F3EA" stroke-width="2"/>
+<circle cx="431" cy="275" r="8" fill="#1F7A6C" stroke="#F6F3EA" stroke-width="2"/>
+<circle cx="601" cy="556" r="8" fill="#1F7A6C" stroke="#F6F3EA" stroke-width="2"/>
+<circle cx="412" cy="394" r="8" fill="#1F7A6C" stroke="#F6F3EA" stroke-width="2"/>
+<circle cx="466" cy="430" r="8" fill="#1F7A6C" stroke="#F6F3EA" stroke-width="2"/>
+<circle cx="459" cy="234" r="8" fill="#1F7A6C" stroke="#F6F3EA" stroke-width="2"/>
+<circle cx="726" cy="356" r="8" fill="#1F7A6C" stroke="#F6F3EA" stroke-width="2"/>
+<circle cx="563" cy="539" r="8" fill="#1F7A6C" stroke="#F6F3EA" stroke-width="2"/>
+<circle cx="829" cy="283" r="8" fill="#1F7A6C" stroke="#F6F3EA" stroke-width="2"/>
+<circle cx="935" cy="86" r="8" fill="#1F7A6C" stroke="#F6F3EA" stroke-width="2"/>
+<circle cx="412" cy="736" r="8" fill="#1F7A6C" stroke="#F6F3EA" stroke-width="2"/>
+<circle cx="658" cy="627" r="8" fill="#1F7A6C" stroke="#F6F3EA" stroke-width="2"/>
+<circle cx="600" cy="330" r="8" fill="#1F7A6C" stroke="#F6F3EA" stroke-width="2"/>
+<circle cx="403" cy="528" r="8" fill="#1F7A6C" stroke="#F6F3EA" stroke-width="2"/>
+<rect x="301" y="502" width="13" height="13" fill="#16302B" stroke="#F6F3EA" stroke-width="2" transform="rotate(45 307 508)"/>
+<rect x="254" y="568" width="13" height="13" fill="#16302B" stroke="#F6F3EA" stroke-width="2" transform="rotate(45 260 574)"/>
+<rect x="338" y="397" width="13" height="13" fill="#16302B" stroke="#F6F3EA" stroke-width="2" transform="rotate(45 344 403)"/>
+<rect x="391" y="333" width="13" height="13" fill="#16302B" stroke="#F6F3EA" stroke-width="2" transform="rotate(45 397 339)"/>
+<rect x="898" y="265" width="13" height="13" fill="#16302B" stroke="#F6F3EA" stroke-width="2" transform="rotate(45 904 271)"/>
+<rect x="933" y="64" width="13" height="13" fill="#16302B" stroke="#F6F3EA" stroke-width="2" transform="rotate(45 939 70)"/>
+<rect x="447" y="543" width="13" height="13" fill="#16302B" stroke="#F6F3EA" stroke-width="2" transform="rotate(45 453 549)"/>
+<rect x="538" y="595" width="13" height="13" fill="#16302B" stroke="#F6F3EA" stroke-width="2" transform="rotate(45 544 601)"/>
+<rect x="888" y="109" width="13" height="13" fill="#16302B" stroke="#F6F3EA" stroke-width="2" transform="rotate(45 894 115)"/>
+</svg>
+<p class="map-label" style="left:591px;top:162px">Deoghar</p>
+<p class="map-label" style="left:797px;top:212px">Basukinath</p>
+<p class="map-label" style="left:601px;top:300px">Parasnath</p>
+<p class="map-label" style="left:513px;top:368px">Rajrappa</p>
+<p class="map-label" style="left:291px;top:224px">Itkhori</p>
+<p class="map-label" style="left:324px;top:440px">Ranchi</p>
+<p class="map-label" style="left:504px;top:421px">Ranchi falls</p>
+<p class="map-label" style="left:115px;top:438px">Lodh Falls</p>
+<p class="map-label" style="left:212px;top:390px">Netarhat</p>
+<p class="map-label" style="left:109px;top:317px">Betla</p>
+<p class="map-label" style="left:615px;top:540px">Dalma</p>
+<p class="map-label" style="left:740px;top:340px">Maithon</p>
+<p class="map-label" style="left:426px;top:720px">Saranda</p>
+<p class="map-label" style="left:129px;top:492px">Navratangarh</p>
+<p class="map-label" style="left:284px;top:357px">Nakta Hill</p>
+<p class="map-label" style="left:197px;top:323px">Megaliths, Isko</p>
+<p class="map-label" style="left:870px;top:283px">Maluti</p>
+<p class="map-label" style="left:821px;top:54px">Rajmahal</p>
+<p class="map-label" style="left:492px;top:615px">Seraikela</p>
+</div>
+<div class="map-side">
+<p class="eyebrow">The asset base</p>
+<h2>126 sites across 24 districts</h2>
+<div class="legend">
+<div class="legend-row"><div class="key p"></div><p class="legend-text">Circle, rust: pilgrimage</p></div>
+<div class="legend-row"><div class="key n"></div><p class="legend-text">Circle, green: waterfalls, forests, lakes</p></div>
+<div class="legend-row"><div class="key h"></div><p class="legend-text">Diamond: heritage and tribal culture</p></div>
+</div>
+<ul class="side-list">
+<li>The best-known sites cluster around Ranchi and are day trips.</li>
+<li>Deoghar and Basukinath carry the pilgrim volume in the north-east.</li>
+<li>The west and south hold the forests, ruins and tribal villages, with the fewest facilities.</li>
+</ul>
+</div>
+<p class="foot">Selected sites from a 126-site inventory. Pin positions are approximate.</p>
+</section>
+<section id="footfall" class="pad-foot" data-transition="fade">
+<p class="eyebrow">Footfall</p>
+<h2>5.79 crore visits in 2025, mid-table among its neighbours</h2>
+<div class="bars">
+<div class="bar-row"><p class="bar-label">West Bengal</p><div class="bar" style="width:1059px"></div><p class="bar-val">29.43 crore</p></div>
+<div class="bar-row"><p class="bar-label">Madhya Pradesh</p><div class="bar" style="width:503px"></div><p class="bar-val">13.96 crore</p></div>
+<div class="bar-row"><p class="bar-label">Bihar</p><div class="bar" style="width:236px"></div><p class="bar-val">6.55 crore</p></div>
+<div class="bar-row me"><p class="bar-label">Jharkhand</p><div class="bar" style="width:208px"></div><p class="bar-val">5.79 crore</p></div>
+<div class="bar-row"><p class="bar-label">Chhattisgarh</p><div class="bar" style="width:115px"></div><p class="bar-val">3.19 crore</p></div>
+<div class="bar-row"><p class="bar-label">Odisha</p><div class="bar" style="width:46px"></div><p class="bar-val">1.28 crore</p></div>
+</div>
+<p class="take">Fourth of six on visits. No figure exists for nights stayed or money spent.</p>
+<p class="foot">Domestic tourist visits, 2025. Ministry of Tourism state-wise compilation, read from a secondary source. Each state reports its own count, and methods differ.</p>
+</section>
+<section id="pattern" class="tone pad-foot" data-transition="fade">
+<p class="eyebrow">The pattern</p>
+<h2>Most visitors come for a day and leave</h2>
+<div class="row">
+<div class="card"><p class="big">55 lakh</p><h3 class="ctitle">One temple, one month</h3><p class="ctext">Devotees at Baidyanath Dham during Shravan 2026, about a tenth of a year’s visits to the state.</p></div>
+<div class="card"><p class="big">15,631</p><h3 class="ctitle">Foreign visits in 2025</h3><p class="ctext">Bihar recorded 7.44 lakh. The Buddhist circuit stops at the state border.</p></div>
+<div class="card"><p class="big">0</p><h3 class="ctitle">Published figures on stay or spending</h3><p class="ctext">The state counts visits. It does not report nights stayed, money spent or purpose of visit.</p></div>
+</div>
+<p class="take">Pilgrimage and day trips bring volume. They bring little overnight stay.</p>
+<p class="foot">Sources: DD News on the 2026 Shravani Mela; Ministry of Tourism state-wise visits, 2025. The one-tenth share compares figures from two different years.</p>
+</section>
+<section id="budget" class="pad-foot" data-transition="fade">
+<p class="eyebrow">The budget</p>
+<h2>₹361.67 crore in 2026-27, announced for viewing structures</h2>
+<div class="row">
+<div class="card"><h3 class="ctitle">What was announced</h3>
+<ul class="plain"><li>Glass bridges and ropeways at Dassam, Jonha and Hundru</li><li>Skywalks and glass watchtowers</li><li>Floating restaurants and solar boats</li><li>A heli-shuttle from Ranchi (2025-26)</li></ul></div>
+<div class="card"><h3 class="ctitle">What was not</h3>
+<ul class="plain"><li>Homestays and small lodges</li><li>Local guides and site interpretation</li><li>Heritage conservation</li><li>Waste, water and safety at sites</li><li>A revenue share for the gram sabha or local body</li></ul></div>
+</div>
+<p class="take">Dassam, Jonha and Hundru appear in both years’ proposals.</p>
+<p class="foot">Budget speeches and PTI reports, 2025-26 (₹336.64 crore) and 2026-27. The allocation is about 0.23% of the state budget, derived from the two figures. Head-wise split not found.</p>
+</section>
+<section id="execution" class="tone pad-foot" data-transition="fade">
+<p class="eyebrow">Execution</p>
+<h2>Tourism uses three-quarters of a small budget</h2>
+<div class="row">
+<div class="card"><p class="big">72.4%</p><h3 class="ctitle">Tourism budget used, 2024-25</h3><p class="ctext">₹113.23 crore spent of ₹156.40 crore. ₹43.17 crore lapsed.</p></div>
+<div class="card"><p class="big">78.2%</p><h3 class="ctitle">Tourism budget used, 2023-24</h3><p class="ctext">₹121.04 crore spent of ₹154.86 crore. ₹33.82 crore lapsed.</p></div>
+<div class="card"><p class="big">0.10%</p><h3 class="ctitle">Share of the state budget, 2024-25</h3><p class="ctext">It was 0.11% in 2023-24.</p></div>
+</div>
+<p class="take">The ₹336.64 crore and ₹361.67 crore announced for 2025-26 and 2026-27 are about 0.23% of the budget. Neither year is audited yet.</p>
+<p class="foot">Source: CAG Appropriation Accounts of Jharkhand, 2023-24 and 2024-25, Grant 46 (Tourism Division). Percentages derived. The announced figures may cover the wider department, which includes art, culture, sports and youth affairs.</p>
+</section>
+<section id="unseen" class="dark pad-foot" data-transition="fade">
+<p class="eyebrow">Outside the plan</p>
+<h2>The sites that set Jharkhand apart receive no investment</h2>
+<div class="row">
+<div class="card"><h3 class="ctitle">Nagvanshi capitals</h3><p class="ctext">Navratangarh and Palkot in Gumla. Palace and temple ruins from the 17th century.</p></div>
+<div class="card"><h3 class="ctitle">Megaliths and rock art</h3><p class="ctext">Chokahatu, Punkri Barwadih and Isko. Communities here still raise megaliths.</p></div>
+<div class="card"><h3 class="ctitle">Living culture</h3><p class="ctext">Sohrai painted villages, Ho and Asur areas, Seraikela Chhau, Paitkar scroll painters.</p></div>
+<div class="card"><h3 class="ctitle">Resistance history</h3><p class="ctext">Ulihatu, Dombari Buru, Bhognadih, Kharsawan and Lugu Buru.</p></div>
+</div>
+<p class="take">46 of 126 inventoried sites are little-visited. None appears in either year’s budget announcements.</p>
+<p class="foot">Visitor levels are an indicative classification from the site inventory. Punkri Barwadih lies in the coal belt and is reported at risk from mining.</p>
+</section>
+<section id="potential" class="pad-foot" data-transition="fade">
+<p class="eyebrow">Illustrative scenario</p>
+<h2>Stay and local retention matter more than footfall</h2>
+<table class="tbl">
+<tr><th></th><th class="num">Now</th><th class="num">With tourism support</th></tr>
+<tr><td>Visits a year</td><td class="num">5.79 crore</td><td class="num">7.24 crore</td></tr>
+<tr><td>Share staying overnight</td><td class="num">20%</td><td class="num">31%</td></tr>
+<tr><td>Average spend per visit</td><td class="num">₹799</td><td class="num">₹1,285</td></tr>
+<tr><td>Visitor spending</td><td class="num">₹4,628 crore</td><td class="num">₹9,300 crore</td></tr>
+<tr><td>Share retained locally</td><td class="num">40%</td><td class="num">60%</td></tr>
+<tr><td>Local income</td><td class="num">₹1,851 crore</td><td class="num up">₹5,580 crore, about three times</td></tr>
+</table>
+<p class="foot">Visits are the reported 2025 count. Spend per visit is calibrated to the NSS 80th round Domestic Tourism Expenditure Survey, 2025-26. Shares of visits, overnight stay and local retention are scenario assumptions.</p>
+</section>
+<section id="assumptions" class="pad-foot" data-transition="fade">
+<p class="eyebrow">Behind the scenario</p>
+<h2>How spend per visit is calibrated</h2>
+<table class="tbl">
+<tr><th>Segment</th><th class="num">Day visit</th><th class="num">Overnight visit</th><th>Survey basis for the overnight figure</th></tr>
+<tr><td>Pilgrimage</td><td class="num">₹400</td><td class="num">₹2,000</td><td>₹7,694 a trip for 2.11 persons. Less transport and packages: ₹2,076 a person.</td></tr>
+<tr><td>Leisure and day trips</td><td class="num">₹450</td><td class="num">₹3,200</td><td>₹11,723 a trip for 1.99 persons. Less transport and packages: ₹3,289 a person.</td></tr>
+<tr><td>Heritage, culture, wildlife</td><td class="num">₹500</td><td class="num">₹3,200</td><td>Holiday trip figure applied.</td></tr>
+</table>
+<p class="take">At today’s mix, with four in five visits ending the same day, this averages ₹799 a visit. With support, 31% stay overnight and the average is ₹1,285.</p>
+<p class="foot">Source: NSS 80th round, Domestic Tourism in India, July 2025 to June 2026, Statement 3.13, all-India averages. Figures are rounded down, as a visit within Jharkhand may be shorter than an average trip. Day-visit figures are derived from one day’s food and recreation or religious spending.</p>
+</section>
+<section id="compare" class="tone pad-foot" data-transition="fade">
+<p class="eyebrow">Scale</p>
+<h2>How tourism compares with other money flows</h2>
+<div class="bars wide">
+<div class="bar-row"><p class="bar-label">Mining, non-tax revenue to the state, 2025-26 revised</p><div class="bar" style="width:700px"></div><p class="bar-val">₹16,000 crore</p></div>
+<div class="bar-row"><p class="bar-label">Maiyan Samman cash transfers, 2026-27</p><div class="bar" style="width:615px"></div><p class="bar-val">₹14,066 crore</p></div>
+<div class="bar-row me"><p class="bar-label">Tourism, local income with support (scenario)</p><div class="bar" style="width:244px"></div><p class="bar-val">₹5,580 crore</p></div>
+<div class="bar-row"><p class="bar-label">State excise revenue, 2026-27 budget</p><div class="bar" style="width:197px"></div><p class="bar-val">₹4,500 crore</p></div>
+<div class="bar-row"><p class="bar-label">MGNREGA allocation, 2026-27</p><div class="bar" style="width:115px"></div><p class="bar-val">₹2,638 crore</p></div>
+<div class="bar-row me"><p class="bar-label">Tourism, local income now (scenario)</p><div class="bar" style="width:81px"></div><p class="bar-val">₹1,851 crore</p></div>
+<div class="bar-row me"><p class="bar-label">Tourism budget, 2026-27</p><div class="bar" style="width:16px"></div><p class="bar-val">₹362 crore</p></div>
+</div>
+<p class="take">With support, tourism could put about twice the MGNREGA allocation into local hands, from a budget of ₹362 crore.</p>
+<p class="foot">These are different kinds of money: state revenue, public transfers and private spending. Tourism rows come from the scenario, calibrated to the NSS 80th round survey. Other rows: PRS Jharkhand Budget Analysis 2026-27.</p>
+</section>
+<section id="devolution" class="dark" data-transition="fade">
+<p class="eyebrow">The argument</p>
+<h2>Make the tourism budget a tool for devolution</h2>
+<div class="row">
+<div class="card"><h3 class="ctitle">Funds</h3><p class="ctext">Untied grants, released directly to gram panchayats and urban bodies that have a listed site.</p></div>
+<div class="card"><h3 class="ctitle">Functions</h3><p class="ctext">Site amenities, entry fees, parking and local guiding notified as local body subjects.</p></div>
+<div class="card"><h3 class="ctitle">Functionaries</h3><p class="ctext">The secretary, junior engineer and accountant answerable to the elected body.</p></div>
+</div>
+<p class="take">Local bodies used 26% to 36% of their funds in 2023-24. The stated reasons, tied grants and too few staff, are decided above them. Jharkhand scored 27.73 on the 2024 devolution index, against 43.89 nationally.</p>
+</section>
+<section id="enhance" class="pad-foot" data-transition="fade">
+<p class="eyebrow">The proposal</p>
+<h2>Raise tourism to 0.35% of the budget next year</h2>
+<div class="row">
+<div class="card" style="flex:0 0 640px"><p class="big" style="font-size:96px">₹600 crore</p><h3 class="ctitle">Proposed for 2027-28</h3><p class="ctext">Up about 66% from ₹361.67 crore, and from 0.23% of the budget. Reach 0.5% within three years.</p></div>
+<div class="card"><h3 class="ctitle">Where the added ₹240 crore goes</h3>
+<table class="tbl">
+<tr><td>Untied site grants to local bodies</td><td class="num">₹100 crore</td></tr>
+<tr><td>Homestays and community enterprise</td><td class="num">₹60 crore</td></tr>
+<tr><td>Heritage conservation and interpretation</td><td class="num">₹40 crore</td></tr>
+<tr><td>Waste, water and safety at sites</td><td class="num">₹20 crore</td></tr>
+<tr><td>Guides, skills and visitor data</td><td class="num">₹20 crore</td></tr>
+</table></div>
+</div>
+<p class="take">If a tenth of the scenario’s added local income is realised, about ₹370 crore a year, it exceeds the added outlay.</p>
+<p class="foot">The amounts are a proposal for discussion, not an official estimate. The increase is tied to devolved spending because the Tourism Division used 72% to 78% of its own budget in the last two audited years.</p>
+</section>
+<section id="rationale" class="pad-foot" data-transition="fade">
+<p class="eyebrow">Rationale for the increase</p>
+<h2>Why ₹600 crore, and why through local bodies</h2>
+<div class="row">
+<div class="card"><p class="big" style="font-size:64px">0.23%</p><h3 class="ctitle">A small base</h3><p class="ctext">Announced share of the state budget. Audited spending is about 0.10%.</p></div>
+<div class="card"><p class="big" style="font-size:64px">46 sites</p><h3 class="ctitle">Unfunded assets</h3><p class="ctext">Little-visited, of 126 inventoried. None is in either year’s announcements.</p></div>
+<div class="card"><p class="big" style="font-size:64px">₹3,730 cr</p><h3 class="ctitle">Return above outlay</h3><p class="ctext">Added local income a year in the scenario. A tenth covers the added ₹240 crore.</p></div>
+<div class="card"><p class="big" style="font-size:64px">72–78%</p><h3 class="ctitle">A full channel</h3><p class="ctext">Budget used by the Tourism Division. New money needs more hands to spend it.</p></div>
+</div>
+<p class="take" style="margin-top:32px">₹100 crore gives 200 sites ₹50 lakh each as untied grants. ₹60 crore supports about 3,000 homestays at ₹2 lakh each.</p>
+<p class="foot">Shares derived from budget announcements and CAG Appropriation Accounts, Grant 46. Local income from the scenario calibrated to the NSS 80th round survey. Unit costs are indicative.</p>
+</section>
+<section id="asks" data-transition="fade">
+<p class="eyebrow">For the 2027-28 budget</p>
+<h2>Five asks</h2>
+<ol class="asks">
+<li>Raise the tourism allocation to about ₹600 crore, with the whole increase routed through local bodies and community enterprise.</li>
+<li>Notify site amenities, fees, parking and guiding as local body functions, with revenue kept locally.</li>
+<li>Fund two circuits outside Ranchi built on village stays: Nagvanshi heritage in Gumla, megaliths and Sohrai art in Hazaribagh.</li>
+<li>Add a waste, water and safety line for every funded destination.</li>
+<li>Report nights stayed, spending and local jobs for each site, alongside footfall.</li>
+</ol>
+</section>
+<section id="sources" class="tone">
+<p class="eyebrow">Sources and limits</p>
+<h2>Where the figures come from</h2>
+<ul class="src">
+<li>Visits by state, 2025: Ministry of Tourism compilation, read from a secondary source.</li>
+<li>Tourism allocations and announcements: state budget speeches and PTI reports, 2025-26 and 2026-27.</li>
+<li>Tourism budget and utilisation: CAG Appropriation Accounts, 2023-24 and 2024-25, Grant 46 (Tourism Division).</li>
+<li>State budget utilisation: CAG State Finances Audit Reports, 2023-24 and 2024-25.</li>
+<li>Local body spending and Finance Commission grants: PRS Jharkhand Budget Analysis 2026-27.</li>
+<li>Devolution score: Panchayat Devolution Index 2024, Ministry of Panchayati Raj and IIPA.</li>
+<li>Shravani Mela count: DD News, August 2026.</li>
+<li>Site inventory: 126 sites compiled from district, tourism department and published sources. Field verification is pending for part of the list.</li>
+<li>Spend per visit: NSS 80th round, Domestic Tourism in India, 2025-26. Shares of visits, overnight stay and local retention are scenario assumptions.</li>
+<li>Proposed allocation: a proposal for discussion.</li>
+<li>Not found: the head-wise split of the announced tourism allocations, and the share of visits that is religious.</li>
+</ul>
+</section>
+</div>
+<div id="bar"><button id="prev" aria-label="Previous slide">&#8592; Previous</button><span id="count"></span><button id="next" aria-label="Next slide">Next &#8594;</button><a href="../../index.html">EcoKheti Foundation</a></div>
+<script>
+(function(){
+var stage=document.getElementById('stage'),s=stage.querySelectorAll('section'),i=0,count=document.getElementById('count');
+function fit(){var k=Math.min(innerWidth/1920,(innerHeight-52)/1080);stage.style.transform='scale('+k+') translate(-50%,-50%)';stage.style.top=((innerHeight-52)/2)+'px';}
+function show(n){i=Math.max(0,Math.min(s.length-1,n));for(var j=0;j<s.length;j++)s[j].classList.toggle('on',j===i);count.textContent=(i+1)+' / '+s.length;try{history.replaceState(null,'','#'+(i+1));}catch(e){}}
+document.getElementById('prev').onclick=function(){show(i-1)};
+document.getElementById('next').onclick=function(){show(i+1)};
+addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' ')show(i+1);if(e.key==='ArrowLeft'||e.key==='PageUp')show(i-1);if(e.key==='Home')show(0);if(e.key==='End')show(s.length-1);});
+var x0=null;addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+addEventListener('touchend',function(e){if(x0===null)return;var d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50)show(i+(d<0?1:-1));x0=null},{passive:true});
+addEventListener('resize',fit);fit();show((parseInt(location.hash.slice(1),10)||1)-1);
+})();
+</script>
+</body>
+</html>

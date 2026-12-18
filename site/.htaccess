@@ -21,6 +21,8 @@ RewriteRule ^ - [CO=ekpreview:on:ecokhetifoundation.org.in:1440:/]
 RewriteCond %{QUERY_STRING} !(^|&)preview=ek-preview-7q4m(&|$)
 RewriteCond %{HTTP_COOKIE} !(^|;\s*)ekpreview=on
 RewriteCond %{REQUEST_URI} !(maintenance\.html|favicon\.(svg|ico)|apple-touch-icon\.png)$
+# Public while the rest of the site is in maintenance: presentations under /talks/
+RewriteCond %{REQUEST_URI} !/talks/
 RewriteRule ^ - [R=503,L]
 ErrorDocument 503 /ecokheti/maintenance.html
 # ===== END MAINTENANCE MODE =====
