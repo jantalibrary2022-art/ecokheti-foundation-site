@@ -16,7 +16,8 @@ html,body{margin:0;height:100%;background:#0E211D;overflow:hidden}
 #stage section.on{display:block}
 #bar{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;align-items:center;gap:16px;padding:10px;font:14px Inter,Arial,sans-serif;color:#B9CFC8;background:rgba(14,33,29,.85)}
 #bar button{font:inherit;color:#F6F3EA;background:#1F3F38;border:1px solid #35574F;border-radius:6px;padding:8px 16px;cursor:pointer}
-#bar a{color:#EDA66F;text-decoration:none}
+body.fs #bar{display:none}
+body.fs{cursor:pointer}
 @media print{html,body{overflow:visible;height:auto;background:#fff}#bar{display:none}#stage{position:static;transform:none!important;width:auto;height:auto}#stage section{display:block!important;position:relative;page-break-after:always}@page{size:1920px 1080px;margin:0}}
 
 :root{--dark:#16302B;--light:#F6F3EA;--tone:#ECE6D4;--card:#FCFAF4;--line:#D6CFBA;--accent:#B04A18;--teal:#1F7A6C;--body:#3F4D48;--soft:#B9CFC8;--warm:#EDA66F}
@@ -349,15 +350,22 @@ h3{font-size:40px;line-height:1.15;font-weight:600}
 </ul>
 </section>
 </div>
-<div id="bar"><button id="prev" aria-label="Previous slide">&#8592; Previous</button><span id="count"></span><button id="next" aria-label="Next slide">Next &#8594;</button><a href="../../index.html">EcoKheti Foundation</a></div>
+<div id="bar"><button id="prev" aria-label="Previous slide">&#8592; Previous</button><span id="count"></span><button id="next" aria-label="Next slide">Next &#8594;</button><button id="full" aria-label="Full screen">Full screen</button></div>
 <script>
 (function(){
 var stage=document.getElementById('stage'),s=stage.querySelectorAll('section'),i=0,count=document.getElementById('count');
-function fit(){var k=Math.min(innerWidth/1920,(innerHeight-52)/1080);stage.style.transform='scale('+k+') translate(-50%,-50%)';stage.style.top=((innerHeight-52)/2)+'px';}
+var root=document.documentElement,full=document.getElementById('full');
+function isFs(){return !!(document.fullscreenElement||document.webkitFullscreenElement)}
+function fit(){var b=isFs()?0:52,k=Math.min(innerWidth/1920,(innerHeight-b)/1080);stage.style.transform='scale('+k+') translate(-50%,-50%)';stage.style.top=((innerHeight-b)/2)+'px';}
+function goFs(){var r=root.requestFullscreen||root.webkitRequestFullscreen;if(r)r.call(root)}
+function onFs(){document.body.classList.toggle('fs',isFs());fit()}
+if(!(root.requestFullscreen||root.webkitRequestFullscreen))full.style.display='none';
+full.onclick=goFs;document.addEventListener('fullscreenchange',onFs);document.addEventListener('webkitfullscreenchange',onFs);
+stage.addEventListener('click',function(e){if(isFs())show(i+(e.clientX<innerWidth/3?-1:1))});
 function show(n){i=Math.max(0,Math.min(s.length-1,n));for(var j=0;j<s.length;j++)s[j].classList.toggle('on',j===i);count.textContent=(i+1)+' / '+s.length;try{history.replaceState(null,'','#'+(i+1));}catch(e){}}
 document.getElementById('prev').onclick=function(){show(i-1)};
 document.getElementById('next').onclick=function(){show(i+1)};
-addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' ')show(i+1);if(e.key==='ArrowLeft'||e.key==='PageUp')show(i-1);if(e.key==='Home')show(0);if(e.key==='End')show(s.length-1);});
+addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' ')show(i+1);if(e.key==='ArrowLeft'||e.key==='PageUp')show(i-1);if(e.key==='Home')show(0);if(e.key==='End')show(s.length-1);if(e.key==='f'||e.key==='F')goFs();});
 var x0=null;addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
 addEventListener('touchend',function(e){if(x0===null)return;var d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50)show(i+(d<0?1:-1));x0=null},{passive:true});
 addEventListener('resize',fit);fit();show((parseInt(location.hash.slice(1),10)||1)-1);
